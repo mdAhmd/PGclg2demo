@@ -29,6 +29,7 @@ const NAV = [
   ['index.html', 'Home'],
   ['about.html', 'About'],
   ['courses.html', 'Courses'],
+  ['pdfs.html', 'PDFs'],
   ['Departments', [['departments.html', 'All Departments'], ['department-arts.html', 'Arts'], ['department-commerce.html', 'Commerce'], ['department-science.html', 'Science']]],
   ['professors.html', 'Professors'],
   ['Students', [['admission.html', 'Admission'], ['exam.html', 'Exam'], ['result.html', 'Result']]],
