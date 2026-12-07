@@ -4,10 +4,10 @@
   front-end gate only, not secure paid access. Never use a password you rely on elsewhere.
 */
 window.STUDENT_RESOURCE_DATA = {
-  whatsappNumber: "919179311186", // Country code +91 followed by the 10-digit WhatsApp number
+  whatsappNumber: "+917869231186", // Country code +91 followed by the 10-digit WhatsApp number
   paymentNumber: "7869231186",
   individualQr: "assets/img/qr20.jpg",
-  bundleQr: "assets/img/qr100", // Keep this exact name, or change it here to qr100.jpg / qr100.png if needed.
+  bundleQr: "assets/img/qr100.jpg", // Keep this exact name, or change it here to qr100.jpg / qr100.png if needed.
   departments: {
     arts: {
       name: "Arts",
@@ -24,13 +24,13 @@ window.STUDENT_RESOURCE_DATA = {
     commerce: {
       name: "Commerce",
       programs: [
-        { id: "bcom-general", name: "B.Com. (General)", years: [1, 2, 3] },
-        { id: "bcom-computer-applications", name: "B.Com. (Computer Applications)", years: [1, 2, 3] },
+        { id: "bcom", name: "B.Com", years: [1, 2, 3] },
+        { id: "BFSI", name: "BFSI", years: [1, 2, 3] },
         { id: "mcom-accounting-finance", name: "M.Com. Accounting & Finance", years: [1, 2] },
         { id: "mcom-business-management", name: "M.Com. Business Management", years: [1, 2] },
         { id: "pgdca", name: "PGDCA", years: [1] }
       ],
-      subjects: ["Financial Accounting", "Business Law", "Business Economics", "Cost Accounting", "Taxation (GST & Income Tax)", "Banking & Insurance", "Computer Applications", "Business Communication"]
+      subjects: ["Financial Accounting", "Business Law", "Business Economics", "Business Communication", "Business Mathematics", "Rural Banking" "Cost Accounting", "Taxation (GST & Income Tax)", "Banking & Insurance", "Computer Applications",  "English", "Hindi", "Understanding India", "Tourism"]
     },
     science: {
       name: "Science",
@@ -46,11 +46,37 @@ window.STUDENT_RESOURCE_DATA = {
     }
   },
   // Add each individual password using the key format shown below.
-  // "commerce|bcom-general|1|important|financial-accounting": "your-password",
-  // "commerce|bcom-general|1|pyq|financial-accounting": "your-password",
-  individualPasswords: {},
+  // "commerce|bcom|1|important|financial-accounting": "your-password",
+//  "commerce|bcom|1|pyq|financial-accounting": "your-password",
+  individualPasswords: {
+    
+  {
+  "commerce|bcom|1|important|financial-accounting": "finance",
+  "commerce|bcom|1|important|business-law": "business",
+  "commerce|bcom|1|important|business-economics": "business",
+  "commerce|bcom|1|important|business-communication": "business",
+  "commerce|bcom|1|important|business-mathematics": "business",
+  "commerce|bcom|1|important|rural-banking": "rural",
+  "commerce|bcom|1|important|cost-accounting": "cost",
+  "commerce|bcom|1|important|taxation-gst-income-tax": "tax",
+  "commerce|bcom|1|important|banking-insurance": "banking",
+  "commerce|bcom|1|important|computer-applications": "computer",
+  "commerce|bcom|1|important|english": "english",
+  "commerce|bcom|1|important|hindi": "hindi",
+  "commerce|bcom|1|important|understanding-india": "india",
+  "commerce|bcom|1|important|tourism": "tourism",
+
+  "commerce|bcom|1|pyq|financial-accounting": "finance",
+  },
   // Add one password per complete programme/year/category bundle.
   // "commerce|bcom-general|1|important": "your-bundle-password",
   // "commerce|bcom-general|1|pyq": "your-bundle-password",
-  bundlePasswords: {}
+  bundlePasswords: {
+
+    "commerce|bcom|1|pyq": "pyq",
+    "commerce|bcom|2|pyq": "pyq",
+    "commerce|bcom|3|pyq": "pyq",
+  
+  
+  }
 };
