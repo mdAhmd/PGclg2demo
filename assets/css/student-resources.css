@@ -1,0 +1,70 @@
+/* Student Resources: scoped styles so the existing college theme stays intact. */
+.student-resources { background: #f6f8f8; }
+.student-resources .sr-heading { max-width: 760px; margin: 0 auto 30px; text-align: center; }
+.student-resources .sr-heading .section-title { margin-bottom: 12px; }
+.student-resources .sr-heading p { margin: 0; }
+.student-resources .sr-panel { background: #fff; border: 1px solid #e2e9e9; border-radius: 18px; padding: clamp(16px, 3vw, 30px); box-shadow: 0 12px 35px rgba(14,42,59,.06); }
+.student-resources .sr-controls { display: grid; grid-template-columns: 1fr .72fr 1.1fr; gap: 14px; align-items: end; }
+.student-resources .sr-field { display: grid; gap: 7px; color: #243d4a; font-size: .88rem; font-weight: 700; }
+.student-resources .sr-field select, .student-resources .sr-field input { width: 100%; min-height: 46px; border: 1px solid #d6e0e2; border-radius: 10px; background: #fff; padding: 10px 12px; color: #173444; font: inherit; font-weight: 500; outline: none; }
+.student-resources .sr-field select:focus, .student-resources .sr-field input:focus, .student-resources .sr-password:focus { border-color: #2d7882; box-shadow: 0 0 0 3px rgba(45,120,130,.12); }
+.student-resources .sr-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 16px; border-bottom: 1px solid #e7eeee; padding-bottom: 14px; }
+.student-resources .sr-tab { border: 1px solid #dce6e7; border-radius: 999px; padding: 10px 16px; background: #fff; color: #38515d; font: inherit; font-weight: 700; cursor: pointer; transition: .18s ease; }
+.student-resources .sr-tab:hover { border-color: #2d7882; color: #14515b; }
+.student-resources .sr-tab.is-active { background: #123b4b; border-color: #123b4b; color: #fff; }
+.student-resources .sr-context { color: #60737c; font-size: .92rem; margin: 0 0 14px; }
+.student-resources .sr-bundle { display: grid; grid-template-columns: 1fr auto; gap: 18px; align-items: center; padding: 20px; border: 1px solid #d6e7e5; border-radius: 14px; background: linear-gradient(120deg, #f0f8f6, #fbfdfc); margin-bottom: 20px; }
+.student-resources .sr-bundle h3 { margin: 4px 0 6px; color: #143c4b; font-size: 1.12rem; }
+.student-resources .sr-bundle p { margin: 0; color: #60747b; font-size: .9rem; }
+.student-resources .sr-kicker { color: #27716e; text-transform: uppercase; letter-spacing: .08em; font-size: .72rem; font-weight: 800; }
+.student-resources .sr-price-line { display: flex; gap: 9px; align-items: baseline; margin-top: 9px; }
+.student-resources .sr-price { color: #123b4b; font-size: 1.35rem; font-weight: 800; }
+.student-resources .sr-saving { color: #26746a; font-size: .82rem; font-weight: 800; }
+.student-resources .sr-button { display: inline-flex; justify-content: center; align-items: center; gap: 7px; min-height: 42px; border: 1px solid #123b4b; border-radius: 9px; padding: 10px 15px; background: #123b4b; color: #fff; text-decoration: none; font: inherit; font-size: .88rem; font-weight: 700; cursor: pointer; transition: .18s ease; }
+.student-resources .sr-button:hover { background: #20576a; border-color: #20576a; transform: translateY(-1px); }
+.student-resources .sr-button.secondary { background: #fff; color: #123b4b; border-color: #cad9dc; }
+.student-resources .sr-button.secondary:hover { background: #f2f7f7; }
+.student-resources .sr-button.small { min-height: 38px; padding: 8px 12px; }
+.student-resources .sr-subject-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
+.student-resources .sr-subject-card { min-width: 0; border: 1px solid #e1e9ea; border-radius: 13px; padding: 17px; background: #fff; }
+.student-resources .sr-subject-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; margin-bottom: 13px; }
+.student-resources .sr-subject-top h3 { margin: 0; color: #183b4a; font-size: 1rem; line-height: 1.35; }
+.student-resources .sr-unit-price { flex: 0 0 auto; border-radius: 7px; background: #f1f5f5; padding: 5px 8px; color: #375560; font-size: .78rem; font-weight: 800; }
+.student-resources .sr-resource-label { color: #657981; font-size: .78rem; font-weight: 700; margin-bottom: 8px; }
+.student-resources .sr-unlock-row { display: grid; grid-template-columns: minmax(0,1fr) auto; gap: 8px; }
+.student-resources .sr-password { width: 100%; min-width: 0; min-height: 40px; border: 1px solid #d8e2e3; border-radius: 8px; padding: 9px 10px; color: #173444; font: inherit; font-size: .85rem; outline: none; }
+.student-resources .sr-card-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 9px; }
+.student-resources .sr-related { margin-top: 13px; padding-top: 11px; border-top: 1px solid #edf1f1; color: #61757d; font-size: .82rem; }
+.student-resources .sr-related button { border: 0; padding: 0; margin-left: 3px; background: transparent; color: #176b75; font: inherit; font-weight: 800; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
+.student-resources .sr-feedback { min-height: 18px; margin: 8px 0 0; color: #a04435; font-size: .8rem; }
+.student-resources .sr-feedback.success { color: #24705e; }
+.student-resources .sr-empty { grid-column: 1/-1; border: 1px dashed #cbd9dc; border-radius: 12px; padding: 24px; color: #60747b; text-align: center; }
+.student-resources .sr-note { margin: 18px 0 0; color: #718087; font-size: .8rem; text-align: center; }
+.student-resources .sr-modal[hidden] { display: none; }
+.student-resources .sr-modal { position: fixed; z-index: 9999; inset: 0; display: grid; place-items: center; padding: 18px; }
+.student-resources .sr-modal-backdrop { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: rgba(8,25,34,.65); cursor: pointer; }
+.student-resources .sr-modal-dialog { position: relative; z-index: 1; width: min(100%, 440px); max-height: min(90vh, 760px); overflow-y: auto; border-radius: 18px; background: #fff; padding: 25px; box-shadow: 0 25px 80px rgba(0,0,0,.25); }
+.student-resources .sr-modal-close { position: absolute; top: 8px; right: 12px; width: 34px; height: 34px; border: 0; border-radius: 50%; background: #eff3f3; color: #34505c; font-size: 1.5rem; cursor: pointer; }
+.student-resources .sr-modal-dialog h3 { margin: 0 34px 7px 0; color: #143b4a; font-size: 1.25rem; }
+.student-resources .sr-modal-dialog p { color: #63777f; font-size: .9rem; line-height: 1.55; }
+.student-resources .sr-qr-wrap { display: grid; place-items: center; padding: 14px; margin: 15px 0; border: 1px solid #e3eaea; border-radius: 12px; background: #fbfdfd; }
+.student-resources .sr-qr-wrap img { display: block; width: min(100%, 245px); max-height: 265px; object-fit: contain; }
+.student-resources .sr-qr-missing { display: none; color: #9b4e41; font-size: .82rem; text-align: center; }
+.student-resources .sr-upi { display: flex; align-items: center; justify-content: space-between; gap: 10px; border: 1px solid #e1e9ea; border-radius: 9px; padding: 10px 12px; color: #244552; font-size: .9rem; }
+.student-resources .sr-modal-actions { display: grid; gap: 9px; margin-top: 15px; }
+.student-resources .sr-modal-actions .sr-button { width: 100%; }
+.student-resources .sr-manual-note { margin: 11px 0 0 !important; font-size: .78rem !important; }
+@media (max-width: 760px) {
+  .student-resources .sr-controls { grid-template-columns: 1fr 1fr; }
+  .student-resources .sr-search { grid-column: 1/-1; }
+  .student-resources .sr-bundle { grid-template-columns: 1fr; }
+  .student-resources .sr-bundle .sr-button { width: 100%; }
+  .student-resources .sr-subject-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 420px) {
+  .student-resources .sr-controls { grid-template-columns: 1fr; }
+  .student-resources .sr-search { grid-column: auto; }
+  .student-resources .sr-unlock-row { grid-template-columns: 1fr; }
+  .student-resources .sr-unlock-row .sr-button { width: 100%; }
+  .student-resources .sr-modal-dialog { padding: 22px 17px; }
+}
