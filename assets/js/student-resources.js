@@ -91,7 +91,7 @@
         <div class="sr-kicker">Complete year bundle</div>
         <h3>All subjects · ${escapeHTML(typeLabel(type))}</h3>
         <p>One bundle for ${escapeHTML(program.name)}, Year ${year}. Includes all subject files in this category.</p>
-        <div class="sr-price-line"><span class="sr-price">₹100</span><span class="sr-saving">Around 50% off compared with buying a typical 9–11-subject set individually</span></div>
+        <div class="sr-price-line"><span class="sr-price">₹100</span><span class="sr-saving">Only for ₹𝟸̶𝟶̶𝟶̶ ₹100</span></div>
       </div>
       <div class="sr-bundle-action">
         <button class="sr-button" type="button" data-open-bundle>Get the ₹100 bundle</button>
@@ -168,15 +168,15 @@
       <p><b>${escapeHTML(subject)}</b><br>${escapeHTML(program.name)} · Year ${year} · ${escapeHTML(typeLabel(selectedType))}</p>
       ${qrMarkup(config.individualQr, "₹20 payment QR code")}
       <div class="sr-upi"><span>Payment number: <b>${escapeHTML(config.paymentNumber || "")}</b></span><button class="sr-button secondary small" type="button" data-copy-upi>Copy</button></div>
-      <div class="sr-modal-actions"><a class="sr-button" href="${whatsappLink(message)}" target="_blank" rel="noopener">Send receipt &amp; request password on WhatsApp</a></div>
-      <p class="sr-manual-note">After WhatsApp opens, attach your payment screenshot manually. It cannot be attached automatically by the link.</p>`);
+      <div class="sr-modal-actions"><a class="sr-button" href="${whatsappLink(message)}" target="_blank" rel="noopener">Send receipt &amp; get password on WhatsApp</a></div>
+      <p class="sr-manual-note">After WhatsApp opens, attach your payment screenshot.</p>`);
   }
 
   function openBundlePayment() {
     const program = currentProgram();
     const year = currentYear();
     const type = selectedType;
-    const message = `Hello, I want the password for the ₹100 complete bundle: ${department.name} | ${program.name} | Year ${year} | All subjects | ${typeLabel(type)}. I have paid and am attaching my receipt.`;
+    const message = `Hello, I want the password for the ₹100 complete bundle: ${department.name} | ${program.name} | Year ${year} | All subjects | ${typeLabel(type)}. I have paid and am attaching my receipt screenshot.`;
     openModal(`
       <div class="sr-kicker">Complete year bundle</div>
       <h3 id="sr-modal-title">All subjects for ₹100</h3>
@@ -184,8 +184,8 @@
       <div class="sr-price-line"><span class="sr-price">₹100</span><span class="sr-saving">Around 50% off*</span></div>
       ${qrMarkup(config.bundleQr, "₹100 complete bundle payment QR code")}
       <div class="sr-modal-actions"><a class="sr-button" href="${whatsappLink(message)}" target="_blank" rel="noopener">Get bundle password on WhatsApp</a></div>
-      <p class="sr-manual-note">Pay using this QR, then attach your payment receipt screenshot in WhatsApp. The message is pre-filled with your selected department, programme, year and bundle type.</p>
-      <p class="sr-manual-note">*Approximate saving compared with buying a typical 9–11-subject set at ₹20 per subject.</p>`);
+      <p class="sr-manual-note">Pay using this QR, then attach your payment receipt screenshot in WhatsApp.</p>
+      <p class="sr-manual-note">only for ₹𝟸̶𝟶̶𝟶̶ ₹100</p>`);
   }
 
   function unlockSubject(subjectSlug) {
@@ -197,7 +197,7 @@
     const input = root.querySelector(`[data-password-subject="${CSS.escape(subjectSlug)}"]`);
     const expected = config.individualPasswords?.[key];
     if (!expected) {
-      setFeedback(subjectSlug, "Password not configured yet. Add it in student-resources-data.js.", false);
+      setFeedback(subjectSlug, "Password not configured yet. student-resources-data.js.", false);
       return;
     }
     if (!input || input.value !== expected) {
@@ -216,7 +216,7 @@
     const feedback = root.querySelector("#sr-bundle-feedback");
     if (!input || !feedback) return;
     if (!expected) {
-      feedback.textContent = "Bundle password not configured yet. Add it in student-resources-data.js.";
+      feedback.textContent = "Bundle password not configured yet. student-resources-data.js.";
       return;
     }
     if (input.value !== expected) {
