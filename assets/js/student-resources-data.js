@@ -44,7 +44,7 @@ window.STUDENT_RESOURCE_DATA = {
       ],
       subjects: ["Physics", "Chemistry", "Mathematics", "Botany", "Zoology", "Environmental Science", "Computer Science (basics)"]
     }
-  }
+  },
   // Add each individual password using the key format shown below.
   // "commerce|bcom|1|important|financial-accounting": "your-password",
 //  "commerce|bcom|1|pyq|financial-accounting": "your-password",
@@ -67,7 +67,7 @@ window.STUDENT_RESOURCE_DATA = {
   "commerce|bcom|1|important|tourism": "tourism",
 
   "commerce|bcom|1|pyq|financial-accounting": "finance",
-  }
+  },
   // Add one password per complete programme/year/category bundle.
   // "commerce|bcom-general|1|important": "your-bundle-password",
   // "commerce|bcom-general|1|pyq": "your-bundle-password",
