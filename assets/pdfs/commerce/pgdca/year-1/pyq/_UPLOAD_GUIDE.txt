@@ -1,0 +1,15 @@
+UPLOAD GUIDE — Commerce / PGDCA / Year 1 / Previous-year questions
+
+Upload these PDF files into this folder (use the exact file names):
+- financial-accounting.pdf
+- business-law.pdf
+- business-economics.pdf
+- cost-accounting.pdf
+- taxation-gst-and-income-tax.pdf
+- banking-and-insurance.pdf
+- computer-applications.pdf
+- business-communication.pdf
+
+For the ₹100 complete set, also upload: all-subjects.zip
+
+Do not upload this guide in place of a PDF. The page checks that a real file exists before showing the payment dialog.

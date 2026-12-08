@@ -1,0 +1,14 @@
+UPLOAD GUIDE — Science / B.Sc. (Biology group) / Year 3 / Important PDFs
+
+Upload these PDF files into this folder (use the exact file names):
+- physics.pdf
+- chemistry.pdf
+- mathematics.pdf
+- botany.pdf
+- zoology.pdf
+- environmental-science.pdf
+- computer-science-basics.pdf
+
+For the ₹100 complete set, also upload: all-subjects.zip
+
+Do not upload this guide in place of a PDF. The page checks that a real file exists before showing the payment dialog.

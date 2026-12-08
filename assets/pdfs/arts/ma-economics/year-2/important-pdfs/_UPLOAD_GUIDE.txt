@@ -1,0 +1,15 @@
+UPLOAD GUIDE — Arts / M.A. Economics / Year 2 / Important PDFs
+
+Upload these PDF files into this folder (use the exact file names):
+- hindi-literature.pdf
+- english-literature.pdf
+- political-science.pdf
+- history.pdf
+- economics.pdf
+- sociology.pdf
+- sanskrit.pdf
+- geography.pdf
+
+For the ₹100 complete set, also upload: all-subjects.zip
+
+Do not upload this guide in place of a PDF. The page checks that a real file exists before showing the payment dialog.
