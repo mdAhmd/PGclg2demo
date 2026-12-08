@@ -9,8 +9,7 @@ window.STUDENT_RESOURCE_DATA = {
   individualQr: "assets/img/qr20.jpg",
   bundleQr: "assets/img/qr100.jpg", // Keep this exact name, or change it here to qr100.jpg / qr100.png if needed.
   departments: {
-    arts: {
-       commerce: {
+    commerce: {
       name: "Commerce",
       programs: [
         { id: "bcom", name: "B.Com", years: [1, 2, 3] },
@@ -21,6 +20,7 @@ window.STUDENT_RESOURCE_DATA = {
       ],
       subjects: ["Financial Accounting", "Business Law", "Business Economics", "Business Communication", "Business Mathematics", "Rural Banking", "Cost Accounting", "Taxation (GST & Income Tax)", "Banking & Insurance", "Computer Applications",  "English", "Hindi", "Understanding India", "Tourism"]
     },
+    arts: {
       name: "Arts",
       programs: [
         { id: "ba", name: "B.A.", years: [1, 2, 3, 4] },
