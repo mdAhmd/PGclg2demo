@@ -10,6 +10,17 @@ window.STUDENT_RESOURCE_DATA = {
   bundleQr: "assets/img/qr100.jpg", // Keep this exact name, or change it here to qr100.jpg / qr100.png if needed.
   departments: {
     arts: {
+       commerce: {
+      name: "Commerce",
+      programs: [
+        { id: "bcom", name: "B.Com", years: [1, 2, 3] },
+        { id: "BFSI", name: "BFSI", years: [1, 2, 3] },
+        { id: "mcom-accounting-finance", name: "M.Com. Accounting & Finance", years: [1, 2] },
+        { id: "mcom-business-management", name: "M.Com. Business Management", years: [1, 2] },
+        { id: "pgdca", name: "PGDCA", years: [1] }
+      ],
+      subjects: ["Financial Accounting", "Business Law", "Business Economics", "Business Communication", "Business Mathematics", "Rural Banking", "Cost Accounting", "Taxation (GST & Income Tax)", "Banking & Insurance", "Computer Applications",  "English", "Hindi", "Understanding India", "Tourism"]
+    },
       name: "Arts",
       programs: [
         { id: "ba", name: "B.A.", years: [1, 2, 3, 4] },
@@ -21,17 +32,7 @@ window.STUDENT_RESOURCE_DATA = {
       ],
       subjects: ["Hindi Literature", "English Literature", "Political Science", "History", "Economics", "Sociology", "Sanskrit", "Geography"]
     },
-    commerce: {
-      name: "Commerce",
-      programs: [
-        { id: "bcom", name: "B.Com", years: [1, 2, 3] },
-        { id: "BFSI", name: "BFSI", years: [1, 2, 3] },
-        { id: "mcom-accounting-finance", name: "M.Com. Accounting & Finance", years: [1, 2] },
-        { id: "mcom-business-management", name: "M.Com. Business Management", years: [1, 2] },
-        { id: "pgdca", name: "PGDCA", years: [1] }
-      ],
-      subjects: ["Financial Accounting", "Business Law", "Business Economics", "Business Communication", "Business Mathematics", "Rural Banking", "Cost Accounting", "Taxation (GST & Income Tax)", "Banking & Insurance", "Computer Applications",  "English", "Hindi", "Understanding India", "Tourism"]
-    },
+   
     science: {
       name: "Science",
       programs: [
